@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="styles.css">
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" integrity="sha512-pUhApVQtLbnpLtJn6DuzDD5o2xtmLJnJ7oBoMsBnzOkVkpqofGLGPaBJ6ayD2zQe3lCgCibhJBi4cj5wAxwVKA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.9.1/mammoth.browser.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -54,6 +56,7 @@
           <button class="tool-tab is-active" id="tab-idea" role="tab" aria-selected="true" aria-controls="panel-idea" data-panel="idea" type="button"><span class="tool-tab-icon icon-idea">✦</span><span class="tool-tab-copy"><strong data-i18n="ideaTool">Ý tưởng → AI</strong><small data-i18n="ideaToolSub">Tạo prompt và kế hoạch</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-text" role="tab" aria-selected="false" aria-controls="panel-text" data-panel="text" type="button" tabindex="-1"><span class="tool-tab-icon icon-text">Aa</span><span class="tool-tab-copy"><strong data-i18n="textTool">Xử lý văn bản</strong><small data-i18n="textToolSub">Đếm, làm sạch, sắp xếp</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-pdf" role="tab" aria-selected="false" aria-controls="panel-pdf" data-panel="pdf" type="button" tabindex="-1"><span class="tool-tab-icon icon-pdf">PDF</span><span class="tool-tab-copy"><strong data-i18n="pdfTool">Gộp / tách PDF</strong><small data-i18n="pdfToolSub">Xử lý tài liệu tại máy</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+          <button class="tool-tab" id="tab-convert" role="tab" aria-selected="false" aria-controls="panel-convert" data-panel="convert" type="button" tabindex="-1"><span class="tool-tab-icon icon-convert">⇄</span><span class="tool-tab-copy"><strong data-i18n="converterTool">Đổi sang PDF</strong><small data-i18n="converterToolSub">Ảnh, DOCX → PDF</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-qr" role="tab" aria-selected="false" aria-controls="panel-qr" data-panel="qr" type="button" tabindex="-1"><span class="tool-tab-icon icon-qr">▦</span><span class="tool-tab-copy"><strong data-i18n="qrTool">Tạo mã QR</strong><small data-i18n="qrToolSub">Chia sẻ liên kết, nội dung</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-password" role="tab" aria-selected="false" aria-controls="panel-password" data-panel="password" type="button" tabindex="-1"><span class="tool-tab-icon icon-password">✳</span><span class="tool-tab-copy"><strong data-i18n="passwordTool">Tạo mật khẩu</strong><small data-i18n="passwordToolSub">Ngẫu nhiên, an toàn</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-image" role="tab" aria-selected="false" aria-controls="panel-image" data-panel="image" type="button" tabindex="-1"><span class="tool-tab-icon icon-image">▧</span><span class="tool-tab-copy"><strong data-i18n="imageTool">Nén ảnh</strong><small data-i18n="imageToolSub">Giảm dung lượng ngay tại máy</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
@@ -118,6 +121,19 @@
             <div class="pdf-result" id="pdf-result" hidden><span id="pdf-result-info"></span><a class="secondary-button download-link" id="pdf-download" download="gon-pdf.pdf" data-i18n="downloadPdf">Tải PDF</a></div>
             <p class="helper-text" data-i18n="pdfPrivacy">Tài liệu không được tải lên máy chủ. PDF mã hóa hoặc có hạn chế quyền có thể không xử lý được.</p>
             <p class="sr-status" id="pdf-status" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="tool-panel" id="panel-convert" role="tabpanel" aria-labelledby="tab-convert" hidden>
+            <div class="panel-heading"><div><p class="panel-kicker" data-i18n="convertKicker">CHUYỂN ĐỔI TỆP</p><h3 data-i18n="convertTitle">Chuyển ảnh hoặc DOCX sang PDF</h3></div><span class="panel-symbol symbol-convert" aria-hidden="true">⇄</span></div>
+            <p class="idea-intro" data-i18n="convertIntro">Chọn loại tệp cần chuyển. Tệp được xử lý trực tiếp trên thiết bị của bạn.</p>
+            <div class="mode-switch" role="group" aria-label="Chọn loại chuyển đổi"><button class="mode-button is-active" id="convert-mode-images" type="button" aria-pressed="true" data-i18n="convertImages">Ảnh → PDF</button><button class="mode-button" id="convert-mode-docx" type="button" aria-pressed="false" data-i18n="convertDocx">DOCX → PDF</button></div>
+            <label class="drop-zone convert-drop" id="convert-drop" for="convert-files"><span class="upload-icon" aria-hidden="true">↑</span><strong id="convert-drop-title" data-i18n="convertDropImages">Chọn một hoặc nhiều ảnh</strong><small id="convert-drop-sub" data-i18n="convertImageLimit">JPG, PNG, WebP · Tối đa 10 ảnh, 20 MB mỗi ảnh</small><input id="convert-files" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+            <ol class="pdf-file-list" id="convert-file-list" aria-label="Tệp được chọn"></ol>
+            <div class="docx-preview-wrap" id="docx-preview-wrap" hidden><h4 data-i18n="docxPreview">Xem trước nội dung</h4><div class="docx-preview" id="docx-preview"></div></div>
+            <button class="primary-button convert-run" id="convert-run" type="button"><span id="convert-run-label" data-i18n="convertImagesRun">Tạo PDF từ ảnh</span><span aria-hidden="true">↘</span></button>
+            <div class="pdf-result" id="convert-result" hidden><span id="convert-result-info"></span><a class="secondary-button download-link" id="convert-download" download="gon-converted.pdf" data-i18n="downloadPdf">Tải PDF</a></div>
+            <p class="helper-text" id="convert-note" data-i18n="convertImageNote">Mỗi ảnh nằm trên một trang riêng. Không tải tệp lên máy chủ.</p>
+            <p class="sr-status" id="convert-status" role="status" aria-live="polite"></p>
           </section>
 
           <section class="tool-panel" id="panel-qr" role="tabpanel" aria-labelledby="tab-qr" hidden>
