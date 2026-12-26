@@ -1,62 +1,62 @@
-# G?n � Everyday tools, made simple
+# Gọn · Everyday tools, made simple
 
-**Website:** [gon](https://duongdvh.github.io/Gon/) � **Author:** [Hai Duong � HACKATO](https://duongdvh.github.io/Profile/)
+**Website:** [gon](https://duongdvh.github.io/Gon/) · **Author:** [Hai Duong · HACKATO](https://duongdvh.github.io/Profile/)
 
 <details open>
-<summary><strong>???? VN � H�?ng d?n ti?ng Vi?t</strong></summary>
+<summary><strong>🇻🇳 VN · Hướng dẫn tiếng Việt</strong></summary>
 
-## Gi?i thi?u
+## Giới thiệu
 
-G?n l� b? ti?n �ch web mi?n ph�, �u ti�n �i?n tho?i v� quy?n ri�ng t�. Ng�?i d�ng c� th? x? l? v�n b?n, t?o m? QR, t?o m?t kh?u ng?u nhi�n v� n�n ?nh ngay trong tr?nh duy?t. Kh�ng c?n t�i kho?n; v�n b?n v� ?nh kh�ng ��?c t?i l�n m�y ch?.
+Gọn là bộ tiện ích web miễn phí, ưu tiên điện thoại và quyền riêng tư. Người dùng có thể xử lý văn bản, tạo mã QR, tạo mật khẩu ngẫu nhiên và nén ảnh ngay trong trình duyệt. Không cần tài khoản; văn bản và ảnh không được tải lên máy chủ.
 
-## S? d?ng
+## Sử dụng
 
-1. M? [G?n](https://duongdvh.github.io/Gon/).
-2. Ch?n c�ng c? ? thanh b�n: **X? l? v�n b?n**, **T?o m? QR**, **T?o m?t kh?u** ho?c **N�n ?nh**.
-3. Nh?p n?i dung ho?c ch?n t?p, ch?nh t�y ch?n v� sao ch�p/t?i k?t qu?.
+1. Mở [Gọn](https://duongdvh.github.io/Gon/).
+2. Chọn công cụ ở thanh bên: **Xử lý văn bản**, **Tạo mã QR**, **Tạo mật khẩu** hoặc **Nén ảnh**.
+3. Nhập nội dung hoặc chọn tệp, chỉnh tùy chọn và sao chép/tải kết quả.
 
-## C�ng c?
+## Công cụ
 
-- **X? l? v�n b?n:** �?m k? t?/t?, x�a kho?ng tr?ng th?a, b? d?ng tr�ng, s?p x?p d?ng, �?i ch? hoa/th�?ng v� sao ch�p.
-- **T?o m? QR:** bi?n li�n k?t ho?c n?i dung th�nh QR PNG. Th� vi?n QRCode.js ��?c t?i t? cdnjs; c?n k?t n?i m?ng �? t?o m?.
-- **T?o m?t kh?u:** ch?n �? d�i 8�64 k? t? v� c�c nh�m k? t?. T?o s? ng?u nhi�n qua Web Crypto c?a tr?nh duy?t.
-- **N�n ?nh:** nh?n JPG, PNG, WebP t?i �a 20 MB; ch?n WebP/JPG, ch?t l�?ng v� chi?u r?ng t?i �a r?i t?i ?nh �? x? l?.
+- **Xử lý văn bản:** đếm ký tự/từ, xóa khoảng trắng thừa, bỏ dòng trùng, sắp xếp dòng, đổi chữ hoa/thường và sao chép.
+- **Tạo mã QR:** biến liên kết hoặc nội dung thành QR PNG. Thư viện QRCode.js được tải từ cdnjs; cần kết nối mạng để tạo mã.
+- **Tạo mật khẩu:** chọn độ dài 8–64 ký tự và các nhóm ký tự. Tạo số ngẫu nhiên qua Web Crypto của trình duyệt.
+- **Nén ảnh:** nhận JPG, PNG, WebP tối đa 20 MB; chọn WebP/JPG, chất lượng và chiều rộng tối đa rồi tải ảnh đã xử lý.
 
-## Ch?y tr�n m�y
+## Chạy trên máy
 
-��y l� website t?nh, kh�ng c� b�?c build. M? `index.html` ho?c ch?y b?ng VS Code Live Server �? xem. M?i t�nh n�ng ch�nh ch?y ph�a tr?nh duy?t; QRCode.js v� ph�ng ch? c?n internet.
+Đây là website tĩnh, không có bước build. Mở `index.html` hoặc chạy bằng VS Code Live Server để xem. Mọi tính năng chính chạy phía trình duyệt; QRCode.js và phông chữ cần internet.
 
-## C?u tr�c
+## Cấu trúc
 
-| T?p | M?c ��ch |
+| Tệp | Mục đích |
 |---|---|
-| `index.html` | N?i dung, giao di?n v� hai ng�n ng? |
-| `styles.css` | B? c?c responsive, tr?ng th�i t��ng t�c v� kh? n�ng truy c?p |
-| `app.js` | C�ng c? v�n b?n, QR, m?t kh?u, n�n ?nh v� chuy?n ng�n ng? |
-| `.github/workflows/pages.yml` | T? �?ng xu?t b?n l�n GitHub Pages |
+| `index.html` | Nội dung, giao diện và hai ngôn ngữ |
+| `styles.css` | Bố cục responsive, trạng thái tương tác và khả năng truy cập |
+| `app.js` | Công cụ văn bản, QR, mật khẩu, nén ảnh và chuyển ngôn ngữ |
+| `.github/workflows/pages.yml` | Tự động xuất bản lên GitHub Pages |
 
-## C�ng ngh? v� quy?n ri�ng t�
+## Công nghệ và quyền riêng tư
 
-HTML, CSS v� JavaScript thu?n; kh�ng c� backend, analytics hay l�u n?i dung ng�?i d�ng. T?p ?nh ��?c �?c v� chuy?n �?i b?ng Canvas tr�n thi?t b?. QRCode.js 1.0.0 l� th� vi?n MIT ��?c t?i t? cdnjs; xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+HTML, CSS và JavaScript thuần; không có backend, analytics hay lưu nội dung người dùng. Tệp ảnh được đọc và chuyển đổi bằng Canvas trên thiết bị. QRCode.js 1.0.0 là thư viện MIT được tải từ cdnjs; xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## Li�n k?t
+## Liên kết
 
-- [Website G?n](https://duongdvh.github.io/Gon/)
-- [H? s� c?a H?i D��ng](https://duongdvh.github.io/Profile/)
+- [Website Gọn](https://duongdvh.github.io/Gon/)
+- [Hồ sơ của Hải Dương](https://duongdvh.github.io/Profile/)
 - [GitHub @duongdvh](https://github.com/duongdvh)
 
 </details>
 
 <details>
-<summary><strong>???? EN � English guide</strong></summary>
+<summary><strong>🇬🇧 EN · English guide</strong></summary>
 
 ## About
 
-G?n is a free, privacy-minded set of small web utilities designed for everyday use and mobile screens. It can tidy text, make QR codes, generate random passwords, and compress images in the browser. No account is needed; text and images are not uploaded to a server.
+Gọn is a free, privacy-minded set of small web utilities designed for everyday use and mobile screens. It can tidy text, make QR codes, generate random passwords, and compress images in the browser. No account is needed; text and images are not uploaded to a server.
 
 ## Use
 
-1. Open [G?n](https://duongdvh.github.io/Gon/).
+1. Open [Gọn](https://duongdvh.github.io/Gon/).
 2. Choose **Text tools**, **QR code maker**, **Password generator**, or **Image compressor** from the tool list.
 3. Enter content or choose a file, adjust options, then copy or download the result.
 
@@ -64,7 +64,7 @@ G?n is a free, privacy-minded set of small web utilities designed for everyday u
 
 - **Text tools:** count characters/words, remove extra spaces or duplicate lines, sort lines, change case, and copy.
 - **QR code maker:** turn a link or text into a PNG QR code. QRCode.js is loaded from cdnjs, so an internet connection is required for QR generation.
-- **Password generator:** choose 8�64 characters and character groups. Random values come from the browser's Web Crypto API.
+- **Password generator:** choose 8–64 characters and character groups. Random values come from the browser's Web Crypto API.
 - **Image compressor:** accepts JPG, PNG, or WebP files up to 20 MB. Choose WebP/JPG, quality, and maximum width, then download the processed image.
 
 ## Run locally
@@ -86,9 +86,8 @@ Plain HTML, CSS, and JavaScript; no backend, analytics, or storage of user conte
 
 ## Links
 
-- [G?n website](https://duongdvh.github.io/Gon/)
+- [Gọn website](https://duongdvh.github.io/Gon/)
 - [Hai Duong's profile](https://duongdvh.github.io/Profile/)
 - [GitHub @duongdvh](https://github.com/duongdvh)
 
 </details>
-
