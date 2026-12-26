@@ -1,0 +1,2 @@
+# Keep the main first-party application source visible in GitHub language statistics.
+app.js -linguist-generated -linguist-vendored
