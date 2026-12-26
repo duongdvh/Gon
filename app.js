@@ -9,8 +9,16 @@
       skip:'Skip navigation',navTools:'Tools',navAbout:'About',eyebrow:'SMALL TOOLS FOR EVERYDAY TASKS',heroTitle:'Small tasks,',heroAccent:'done quickly.',heroDescription:'Make a QR code, tidy text, generate a password, or compress an image. Open a tool and finish in seconds.',heroCta:'Explore tools',workspaceEyebrow:'READY WHEN YOU NEED IT',toolsTitle:'Choose a task to get started',privacy:'Your files and content are processed on your device.',textTool:'Text tools',textToolSub:'Count, clean, and sort',qrTool:'QR code maker',qrToolSub:'Share a link or message',passwordTool:'Password generator',passwordToolSub:'Random and secure',imageTool:'Image compressor',imageToolSub:'Reduce file size locally',noAccount:'No account · No uploads',textKicker:'TEXT',textTitle:'Tidy up your text',textLabel:'Your text',textPlaceholder:'Paste or type your text here...',clear:'Clear text',textActions:'Quick actions',trim:'Remove extra spaces',dedupe:'Remove duplicate lines',sortLines:'Sort lines A → Z',uppercase:'UPPERCASE',lowercase:'lowercase',copyText:'Copy text',chars:'characters',word:'word',words:'words',qrKicker:'SHARE IN A SNAP',qrTitle:'Make a QR code',qrLabel:'Link or content',qrPlaceholder:'https://... or enter what you want to share',qrSize:'Image size',generateQR:'Generate QR code',downloadQR:'Download PNG',qrPrivacy:'QR codes are generated in your browser. Your content is not sent to a server.',passwordKicker:'PERSONAL SECURITY',passwordTitle:'Create a strong password',passwordLabel:'New password',passwordPlaceholder:'Press generate to start',notGenerated:'Not generated',passwordLength:'Length',includeChars:'Include characters',uppercaseChars:'Uppercase (A–Z)',lowercaseChars:'Lowercase (a–z)',numbers:'Numbers (0–9)',symbols:'Symbols',generatePassword:'Generate password',passwordPrivacy:'Passwords use your browser’s cryptographically secure random generator.',imageKicker:'IMAGE OPTIMIZATION',imageTitle:'Compress an image locally',dropTitle:'Drop an image here or choose a file',dropSub:'JPG, PNG, or WebP · Up to 20 MB',removeImage:'Remove image',outputFormat:'Output format',maxWidth:'Maximum width (px)',quality:'Quality',compressImage:'Compress image',downloadImage:'Download compressed image',imagePrivacy:'Images are processed in your browser and are not uploaded.',aboutKicker:'MADE TO BE USEFUL',aboutTitle:'Fewer steps. Lighter work.',aboutDescription:'Gọn brings everyday mini utilities together in one place. Free to use, no account needed, and privacy-minded.',meetMaker:'Meet the maker',footerCredit:'A small project by Hai Duong',profileLink:'Profile',switchLang:'Chuyển sang tiếng Việt',copied:'Copied.',nothingToCopy:'There is nothing to copy yet.',textCleaned:'Text cleaned.',textDeduped:'Duplicate lines removed.',textSorted:'Lines sorted.',chooseQR:'Enter a link or some content first.',qrReady:'QR code is ready.',qrFailed:'Could not make this QR code. Try shorter content.',qrUnavailable:'The QR library did not load. Check your connection and reload.',chooseType:'Select at least one character type.',generated:'Password generated.',veryStrong:'Very strong',strong:'Strong',medium:'Good',weak:'Increase the length or add more character types.',chooseImage:'Choose a JPG, PNG, or WebP image under 20 MB.',imageReady:'Image compressed.',imageFailed:'Could not process this image. Try another format.',dropFile:'Choose a valid image file under 20 MB.',fileTooLarge:'This image is over the 20 MB limit.',imageNoSupport:'Your browser cannot process this image.',saved:'Image downloaded.',reduced:'smaller',larger:'larger',sameSize:'about the same size',imageQualityHint:'Compression applies to JPG and WebP; WebP usually creates a smaller file.',strengthCopy:'Estimated strength',languageName:'English'
     }
   };
+  const moreWords = {
+    vi: {
+      heroTitle:'Ý tưởng,',heroAccent:'thành việc làm được.',heroDescription:'Từ ý tưởng đến prompt và kế hoạch hành động cùng AI. Kèm những tiện ích nhỏ cho văn bản, PDF, QR và hình ảnh.',heroCta:'Bắt đầu với ý tưởng',ideaTool:'Ý tưởng → AI',ideaToolSub:'Tạo prompt và kế hoạch',pdfTool:'Gộp / tách PDF',pdfToolSub:'Xử lý tài liệu tại máy',jsonPretty:'Định dạng JSON',jsonMinify:'Thu gọn JSON',jsonReady:'JSON hợp lệ, đã cập nhật.',jsonInvalid:'JSON không hợp lệ:',ideaKicker:'AI IDEA LAB',ideaTitle:'Biến ý tưởng thành việc làm được',ideaIntro:'Mô tả điều bạn muốn tạo. Gọn sẽ soạn prompt rõ ràng và một lộ trình bắt đầu để bạn mang sang ChatGPT, Gemini, Claude hoặc công cụ AI khác.',ideaType:'Bạn muốn làm gì?',ideaWebsite:'Website / ứng dụng',ideaVideo:'Video ngắn',ideaSocial:'Bài đăng mạng xã hội',ideaImage:'Hình ảnh / thiết kế',ideaLearning:'Học tập / nghiên cứu',ideaBusiness:'Ý tưởng kinh doanh',ideaProblem:'Giải quyết vấn đề',ideaOther:'Việc khác',ideaOutputLanguage:'Ngôn ngữ đầu ra',ideaMainLabel:'Ý tưởng hoặc mục tiêu *',ideaMainPlaceholder:'Ví dụ: làm website giúp chủ quán nhỏ tạo menu QR và cập nhật món dễ dàng...',ideaAudience:'Ai sẽ dùng?',ideaAudiencePlaceholder:'Ví dụ: chủ quán cà phê nhỏ',ideaTone:'Phong cách mong muốn',toneClear:'Rõ ràng, thực tế',toneFriendly:'Thân thiện, gần gũi',toneCreative:'Sáng tạo, nổi bật',toneProfessional:'Chuyên nghiệp',ideaContext:'Thông tin nền, nền tảng hoặc chi tiết quan trọng',ideaContextPlaceholder:'Mục đích, nền tảng, thời lượng, tình huống hiện tại...',ideaLimits:'Giới hạn hoặc điều cần tránh',ideaLimitsPlaceholder:'Ngân sách, thời hạn, công cụ sẵn có, điều không muốn...',generateBrief:'Tạo prompt và kế hoạch',promptTab:'Prompt',planTab:'Kế hoạch',resultLabel:'Kết quả được tạo',copyResult:'Sao chép',downloadPlan:'Tải prompt + kế hoạch (.md)',ideaLocalNote:'Nội dung được tạo trên thiết bị này, không gửi tới dịch vụ AI. Sao chép prompt sang công cụ AI bạn chọn.',needIdea:'Hãy mô tả ý tưởng hoặc mục tiêu trước.',ideaReady:'Đã tạo prompt và kế hoạch. Bạn có thể chỉnh sửa trước khi sao chép.',promptCopied:'Đã sao chép nội dung đang xem.',pdfKicker:'TÀI LIỆU',pdfTitle:'Gộp hoặc trích trang PDF',pdfIntro:'Chọn nhiều tệp để gộp theo thứ tự, hoặc lấy riêng các trang cần dùng. Tệp được xử lý trong trình duyệt.',mergePdf:'Gộp PDF',extractPdf:'Trích trang',dropPdf:'Thả tệp PDF hoặc chọn tệp',pdfLimit:'Tối đa 10 tệp · 50 MB mỗi tệp',pageRanges:'Trang cần trích',rangeHint:'Ghi số trang, dải trang hoặc kết hợp; số trang bắt đầu từ 1.',runPdf:'Gộp các PDF',runExtract:'Tạo PDF từ các trang chọn',downloadPdf:'Tải PDF',pdfPrivacy:'Tài liệu không được tải lên máy chủ. PDF mã hóa hoặc có hạn chế quyền có thể không xử lý được.',pdfLibraryMissing:'Thư viện PDF chưa tải được. Kiểm tra mạng rồi tải lại trang.',pdfNeedOne:'Hãy chọn ít nhất một tệp PDF.',pdfNeedTwo:'Chọn ít nhất hai tệp PDF để gộp.',pdfReadyMerge:'Đã ghép PDF.',pdfReadyExtract:'Đã trích trang PDF.',pdfFail:'Không xử lý được PDF này. Có thể tệp bị lỗi, mã hóa hoặc không được hỗ trợ.',pdfBadRange:'Dải trang không hợp lệ hoặc vượt quá số trang trong tệp.',pdfFileType:'Chỉ nhận tệp PDF.',pdfMany:'Bạn có thể chọn tối đa 10 tệp.',pdfLarge:'Mỗi tệp cần nhỏ hơn 50 MB.',removeFile:'Xóa tệp',moveUp:'Chuyển lên',moveDown:'Chuyển xuống',pdfCount:'tệp',promptIntroHeading:'Vai trò và yêu cầu',promptOutputHeading:'Đầu ra mong muốn',promptInputIdea:'Ý tưởng / mục tiêu',promptInputAudience:'Người dùng / đối tượng',promptInputContext:'Thông tin nền',promptInputConstraints:'Giới hạn',promptInputTone:'Phong cách',promptInstructions:'Hãy nêu giả định trước khi bắt đầu nếu còn thiếu dữ kiện. Ưu tiên một phiên bản đầu khả thi, chia nhỏ bước làm, chỉ rõ điểm cần kiểm tra và tránh tự bịa thông tin.',planHeading:'Kế hoạch bắt đầu',planAcceptance:'Tiêu chí hoàn thành',planStep1:'Làm rõ mục tiêu và người dùng',planTask1:'Viết một câu mô tả kết quả cần đạt; xác định ai dùng và vấn đề nào được giải quyết.',planStep2:'Chốt phạm vi bản đầu',planTask2:'Liệt kê tính năng hoặc nội dung bắt buộc, điều để sau và giới hạn thực tế.',planStep3:'Tạo bản nháp / phiên bản nhỏ nhất',planTask3:'Chia việc thành phần nhỏ có thể làm và xem lại; chọn công cụ phù hợp.',planStep4:'Thử với tình huống thật',planTask4:'Kiểm tra trên thiết bị hoặc với người dùng đại diện; ghi lại lỗi và điểm gây khó hiểu.',planStep5:'Hoàn thiện và chia sẻ',planTask5:'Sửa các vấn đề quan trọng, chuẩn bị hướng dẫn sử dụng và xác định bước tiếp theo.',planCriterion1:'Kết quả giải quyết đúng mục tiêu đã nêu.',planCriterion2:'Người dùng mục tiêu có thể hiểu và sử dụng bản đầu.',planCriterion3:'Các giới hạn, dữ liệu và chi phí được ghi rõ.',planCriterion4:'Có cách kiểm tra kết quả và tiêu chí dừng.',taskHintWebsite:'Gồm nhu cầu người dùng, cấu trúc trang, luồng chính, tính năng bản đầu, công nghệ phù hợp và cách kiểm tra.',taskHintVideo:'Gồm ý tưởng chủ đạo, câu mở đầu thu hút, lời thoại, cảnh quay, chữ trên màn hình, âm thanh và lời kêu gọi.',taskHintSocial:'Gồm mục tiêu bài đăng, góc tiếp cận, vài câu mở đầu, nội dung chính, CTA và gợi ý định dạng.',taskHintImage:'Gồm chủ thể, bối cảnh, bố cục, ánh sáng, bảng màu, phong cách, tỷ lệ khung hình và chi tiết cần tránh.',taskHintLearning:'Gồm kiến thức nền, lộ trình theo buổi, ví dụ, bài thực hành, câu hỏi tự kiểm tra và cách nhận phản hồi.',taskHintBusiness:'Gồm khách hàng, vấn đề, giá trị đề xuất, cách kiểm chứng nhu cầu, bản thử nghiệm, kênh tiếp cận và chỉ số.',taskHintProblem:'Gồm triệu chứng, nguyên nhân khả dĩ, câu hỏi cần xác minh, lựa chọn xử lý, rủi ro và bước thử ít rủi ro.',taskHintOther:'Làm rõ kết quả mong muốn, cách thực hiện, tài nguyên, rủi ro và cách đánh giá.'
+    },
+    en: {
+      heroTitle:'Ideas,',heroAccent:'made actionable.',heroDescription:'Turn an idea into an AI prompt and an actionable plan. Plus everyday tools for text, PDFs, QR codes, and images.',heroCta:'Start with an idea',ideaTool:'Idea → AI',ideaToolSub:'Build a prompt and plan',pdfTool:'Merge / split PDF',pdfToolSub:'Process documents locally',jsonPretty:'Format JSON',jsonMinify:'Minify JSON',jsonReady:'Valid JSON, updated.',jsonInvalid:'Invalid JSON:',ideaKicker:'AI IDEA LAB',ideaTitle:'Turn an idea into a clear next step',ideaIntro:'Describe what you want to make. Gọn drafts a detailed prompt and a starting plan you can take to ChatGPT, Gemini, Claude, or another AI tool.',ideaType:'What are you making?',ideaWebsite:'Website / app',ideaVideo:'Short video',ideaSocial:'Social media post',ideaImage:'Image / design',ideaLearning:'Learning / research',ideaBusiness:'Business idea',ideaProblem:'Solve a problem',ideaOther:'Something else',ideaOutputLanguage:'Output language',ideaMainLabel:'Idea or goal *',ideaMainPlaceholder:'Example: make a website that helps small cafés create a QR menu and update dishes easily...',ideaAudience:'Who will use it?',ideaAudiencePlaceholder:'Example: owners of small cafés',ideaTone:'Preferred style',toneClear:'Clear and practical',toneFriendly:'Friendly and approachable',toneCreative:'Creative and distinctive',toneProfessional:'Professional',ideaContext:'Context, platform, or important details',ideaContextPlaceholder:'Purpose, platform, length, current situation...',ideaLimits:'Constraints or things to avoid',ideaLimitsPlaceholder:'Budget, deadline, available tools, things to avoid...',generateBrief:'Build prompt and plan',promptTab:'Prompt',planTab:'Plan',resultLabel:'Generated result',copyResult:'Copy',downloadPlan:'Download prompt + plan (.md)',ideaLocalNote:'Generated on this device and not sent to an AI service. Copy the prompt into the AI tool you choose.',needIdea:'Describe your idea or goal first.',ideaReady:'Prompt and plan are ready. You can edit them before copying.',promptCopied:'Copied the current text.',pdfKicker:'DOCUMENTS',pdfTitle:'Merge PDFs or extract pages',pdfIntro:'Choose multiple files to merge in order, or extract only the pages you need. Files are processed in your browser.',mergePdf:'Merge PDFs',extractPdf:'Extract pages',dropPdf:'Drop PDF files here or choose files',pdfLimit:'Up to 10 files · 50 MB per file',pageRanges:'Pages to extract',rangeHint:'Enter page numbers or ranges, separated by commas. Page numbering starts at 1.',runPdf:'Merge PDFs',runExtract:'Create PDF from selected pages',downloadPdf:'Download PDF',pdfPrivacy:'Documents are not uploaded. Encrypted PDFs or files with permission restrictions may not work.',pdfLibraryMissing:'The PDF library did not load. Check your connection and reload.',pdfNeedOne:'Choose at least one PDF file.',pdfNeedTwo:'Choose at least two PDF files to merge.',pdfReadyMerge:'PDFs merged.',pdfReadyExtract:'Pages extracted.',pdfFail:'Could not process this PDF. It may be damaged, encrypted, or unsupported.',pdfBadRange:'The page range is invalid or exceeds the number of pages in the file.',pdfFileType:'Only PDF files are accepted.',pdfMany:'You can choose up to 10 files.',pdfLarge:'Each file must be under 50 MB.',removeFile:'Remove file',moveUp:'Move up',moveDown:'Move down',pdfCount:'files',promptIntroHeading:'Role and request',promptOutputHeading:'Requested deliverables',promptInputIdea:'Idea / goal',promptInputAudience:'Audience',promptInputContext:'Context',promptInputConstraints:'Constraints',promptInputTone:'Style',promptInstructions:'State assumptions when information is missing. Prioritize a feasible first version, break work into manageable steps, identify checks, and never invent facts.',planHeading:'Getting started',planAcceptance:'Done when',planStep1:'Clarify the goal and audience',planTask1:'Write one sentence describing the outcome; identify who will use it and what problem it solves.',planStep2:'Set the first-version scope',planTask2:'List must-have features or content, what can wait, and practical constraints.',planStep3:'Create a small first draft',planTask3:'Break work into reviewable pieces and choose suitable tools.',planStep4:'Try a real scenario',planTask4:'Check on target devices or with representative users; note defects and confusing parts.',planStep5:'Refine and share',planTask5:'Fix the important issues, prepare usage notes, and define the next step.',planCriterion1:'The result addresses the stated goal.',planCriterion2:'A target user can understand and use the first version.',planCriterion3:'Constraints, data, and costs are documented.',planCriterion4:'There is a way to verify the result and know when to stop.',taskHintWebsite:'Cover user needs, page structure, main flow, MVP features, suitable technology, and how to verify it.',taskHintVideo:'Cover the concept, hook, spoken script, scenes, on-screen text, sound, and call to action.',taskHintSocial:'Cover the post goal, angle, opening options, main copy, CTA, and suggested format.',taskHintImage:'Cover subject, setting, composition, lighting, palette, style, aspect ratio, and what to avoid.',taskHintLearning:'Cover prerequisites, a session-by-session path, examples, practice, self-check questions, and feedback.',taskHintBusiness:'Cover customers, pain point, value proposition, validation, a small experiment, reach, and metrics.',taskHintProblem:'Cover symptoms, possible causes, facts to verify, options, risks, and a low-risk first step.',taskHintOther:'Clarify the desired outcome, approach, resources, risks, and how success will be evaluated.'
+    }
+  };
   let language = localStorage.getItem('gon-language') === 'en' ? 'en' : 'vi';
-  const t = key => words[language][key] || key;
+  const t = key => moreWords[language][key] || words[language][key] || key;
   const $ = selector => document.querySelector(selector);
   const $$ = selector => [...document.querySelectorAll(selector)];
 
@@ -25,6 +33,12 @@
     $('#password-copy').setAttribute('aria-label', language === 'vi' ? 'Sao chép mật khẩu' : 'Copy password');
     $('#text-count').textContent = countText($('#text-input').value);
     $('#quality-value').textContent = `${$('#image-quality').value}%`;
+    $('#result-tab-prompt').textContent = t('promptTab');
+    $('#result-tab-plan').textContent = t('planTab');
+    $('#idea-language').value = language;
+    $('#idea-main').placeholder = ideaHints[language][$('#idea-type').value] || ideaHints[language].other;
+    $('#pdf-run span').textContent = pdfMode === 'merge' ? t('runPdf') : t('runExtract');
+    renderPdfFiles();
     updateStrengthLabel();
   }
 
@@ -59,6 +73,183 @@
     });
   });
 
+  const ideaHints = {
+    vi: {website:'Ví dụ: làm website giúp chủ quán nhỏ tạo menu QR và cập nhật món dễ dàng...',video:'Ví dụ: video TikTok 30 giây giới thiệu cách tiết kiệm thời gian với AI...',social:'Ví dụ: bài đăng Facebook giới thiệu dịch vụ thiết kế website cho cửa hàng nhỏ...',image:'Ví dụ: ảnh bìa cho video về học tiếng Anh, phong cách tươi sáng và dễ đọc...',learning:'Ví dụ: lộ trình 4 tuần học HTML/CSS để tự làm trang giới thiệu cá nhân...',business:'Ví dụ: dịch vụ đặt lịch online đơn giản cho tiệm làm đẹp ở địa phương...',problem:'Ví dụ: tìm cách giảm thời gian trả lời các câu hỏi lặp lại của khách hàng...',other:'Mô tả kết quả bạn muốn tạo hoặc vấn đề bạn muốn giải quyết...'},
+    en: {website:'Example: a website that lets small cafés create a QR menu and easily update dishes...',video:'Example: a 30-second TikTok about saving time with AI...',social:'Example: a Facebook post introducing web design for small shops...',image:'Example: a cover image for an English-learning video, bright and easy to read...',learning:'Example: a four-week HTML/CSS path to build a personal profile page...',business:'Example: a simple online booking service for local beauty salons...',problem:'Example: reduce time spent answering repeated customer questions...',other:'Describe the outcome you want or the problem you want to solve...'}
+  };
+  $('#idea-type').addEventListener('change', () => { $('#idea-main').placeholder = ideaHints[language][$('#idea-type').value] || ideaHints[language].other; });
+
+  const typeNames = {
+    vi:{website:'website hoặc ứng dụng',video:'video ngắn',social:'bài đăng mạng xã hội',image:'hình ảnh hoặc thiết kế',learning:'lộ trình học tập hoặc nghiên cứu',business:'ý tưởng kinh doanh',problem:'giải pháp cho vấn đề',other:'sản phẩm hoặc nội dung'},
+    en:{website:'a website or app',video:'a short video',social:'a social media post',image:'an image or design',learning:'a learning or research path',business:'a business idea',problem:'a solution to a problem',other:'a product or piece of content'}
+  };
+  const planSteps = {
+    vi:{
+      website:[['Xác định người dùng và việc họ cần làm','Viết 2–3 tình huống sử dụng quan trọng nhất.'],['Phác thảo cấu trúc và luồng chính','Vẽ nhanh các màn hình; ghi rõ hành động từ đầu đến kết quả.'],['Làm bản đầu và kiểm tra','Ưu tiên luồng chính; thử trên điện thoại và máy tính.'],['Hoàn thiện và đưa lên mạng','Sửa lỗi, bổ sung hướng dẫn ngắn và kiểm tra liên kết.']],
+      video:[['Chốt người xem và thông điệp','Viết một câu về điều người xem cần nhớ sau video.'],['Viết hook, lời thoại và nhịp cảnh','Mở bằng điểm thu hút; chia nội dung theo mốc thời gian.'],['Quay hoặc tạo tư liệu rồi dựng bản nháp','Thêm phụ đề dễ đọc, hình minh họa và âm thanh phù hợp.'],['Xem lại và xuất bản','Kiểm tra khung dọc, âm lượng, chính tả và CTA.']],
+      social:[['Chọn mục tiêu và người đọc','Chọn một mục tiêu chính: giải thích, tương tác hoặc chuyển đổi.'],['Tạo góc nội dung và câu mở đầu','Viết vài hook khác nhau; giữ thông điệp nhất quán.'],['Soạn bản đăng và hình đi kèm','Dùng câu ngắn, thông tin có căn cứ và CTA tự nhiên.'],['Kiểm tra rồi đăng','Rà chính tả, liên kết, quyền hình ảnh và theo dõi phản hồi.']],
+      image:[['Viết brief hình ảnh','Chốt chủ thể, thông điệp, nền tảng và tỷ lệ khung hình.'],['Chọn phong cách và tham chiếu','Gom màu sắc, ánh sáng, bố cục và ví dụ mong muốn.'],['Tạo vài phương án','So sánh khả năng đọc, độ rõ chủ thể và tính nhất quán.'],['Chỉnh sửa và xuất đúng kích thước','Kiểm tra trên màn hình đích, nén ảnh và lưu định dạng phù hợp.']],
+      learning:[['Xác định trình độ hiện tại và mục tiêu','Chọn một sản phẩm cuối cùng để chứng minh đã học được.'],['Chia mục tiêu thành các buổi ngắn','Mỗi buổi có một khái niệm, một ví dụ và một bài tập.'],['Thực hành và nhận phản hồi','Làm bài nhỏ, so với tiêu chí và ghi lại chỗ chưa hiểu.'],['Ôn lại và áp dụng vào sản phẩm','Tạo một dự án nhỏ ghép các kiến thức đã học.']],
+      business:[['Xác minh vấn đề của khách hàng','Phỏng vấn hoặc quan sát một nhóm khách hàng mục tiêu.'],['Đề xuất giá trị và mô hình thử','Mô tả kết quả có ích và cách cung cấp nó.'],['Chạy thử nhỏ, chi phí thấp','Thử với một nhóm hẹp trước khi đầu tư lớn.'],['Đo kết quả rồi quyết định','Theo dõi nhu cầu, chi phí và phản hồi; tiếp tục hoặc điều chỉnh.']],
+      problem:[['Mô tả vấn đề bằng dữ kiện','Ghi thời điểm, tần suất, tác động và ví dụ cụ thể.'],['Tìm nguyên nhân có thể kiểm chứng','Phân biệt triệu chứng với nguyên nhân; hỏi người liên quan.'],['So sánh các phương án xử lý','Đánh giá hiệu quả, chi phí, rủi ro và khả năng đảo ngược.'],['Thử phương án nhỏ và đo lại','Đặt mốc kiểm tra trước; giữ hoặc đổi hướng theo kết quả.']],
+      other:[['Làm rõ kết quả mong muốn','Viết tiêu chí để biết việc đã hoàn thành.'],['Chia việc thành các bước nhỏ','Nêu đầu vào, công cụ, người phụ trách và phụ thuộc.'],['Tạo bản đầu để nhận phản hồi','Làm phần quan trọng nhất trước, tránh thêm phạm vi sớm.'],['Kiểm tra và hoàn thiện','So kết quả với mục tiêu, sửa điểm vướng và ghi bước tiếp theo.']]
+    },
+    en:{
+      website:[['Identify users and their main task','Write two or three important use cases.'],['Sketch the structure and core flow','Roughly map screens and the path from start to outcome.'],['Build a first version and check it','Prioritize the main flow; try it on phone and desktop.'],['Refine and publish','Fix issues, add a short guide, and check links.']],
+      video:[['Set the audience and message','Write one sentence describing what viewers should remember.'],['Draft the hook, script, and scene rhythm','Open with a hook and divide content by time.'],['Create footage and edit a draft','Add readable captions, visuals, and suitable sound.'],['Review and publish','Check vertical framing, audio, spelling, and CTA.']],
+      social:[['Choose a goal and audience','Pick one main goal: explain, engage, or convert.'],['Develop an angle and opening lines','Draft a few hooks and keep the message consistent.'],['Write the post and supporting visual','Use concise copy, supported claims, and a natural CTA.'],['Review and publish','Check spelling, links, image rights, and responses.']],
+      image:[['Write the image brief','Set the subject, message, platform, and aspect ratio.'],['Choose a style and references','Collect examples for color, lighting, and composition.'],['Create a few alternatives','Compare readability, subject clarity, and consistency.'],['Refine and export','Check on the target screen, compress, and save a suitable format.']],
+      learning:[['Set the starting level and goal','Choose a final artifact that demonstrates what you learned.'],['Break the goal into short sessions','Give each session one concept, example, and exercise.'],['Practice and get feedback','Complete a small task and note what remains unclear.'],['Review and apply the learning','Build a small project using the skills together.']],
+      business:[['Validate the customer problem','Interview or observe a small target group.'],['Define value and a test model','Describe the useful outcome and how to deliver it.'],['Run a low-cost experiment','Test with a narrow group before making a large investment.'],['Measure and decide','Track demand, cost, and feedback; continue or adjust.']],
+      problem:[['Describe the problem with evidence','Record timing, frequency, impact, and concrete examples.'],['Find testable possible causes','Separate symptoms from causes and ask people involved.'],['Compare response options','Assess impact, cost, risk, and reversibility.'],['Test a small change and measure again','Set a review point and keep or change direction based on results.']],
+      other:[['Clarify the desired outcome','Write criteria that show when the task is complete.'],['Break the work into small steps','List inputs, tools, owner, and dependencies.'],['Make a first draft for feedback','Do the most important part first and avoid early scope creep.'],['Review and refine','Compare with the goal, fix friction, and define the next step.']]
+    }
+  };
+  let activeIdeaOutput = 'prompt';
+  function planFor(type, languageCode, goal, audience, constraints) {
+    const local = languageCode === 'vi';
+    const steps = planSteps[languageCode][type] || planSteps[languageCode].other;
+    const title = local ? 'Kế hoạch bắt đầu' : 'Getting started';
+    let output = `# ${title}\n\n`;
+    if (goal) output += `${local ? '**Mục tiêu:**' : '**Goal:**'} ${goal}\n`;
+    if (audience) output += `${local ? '**Đối tượng:**' : '**Audience:**'} ${audience}\n`;
+    if (constraints) output += `${local ? '**Giới hạn:**' : '**Constraints:**'} ${constraints}\n`;
+    output += '\n';
+    steps.forEach((step,index) => { output += `## ${index + 1}. ${step[0]}\n- [ ] ${step[1]}\n\n`; });
+    output += `## ${local ? 'Tiêu chí hoàn thành' : 'Done when'}\n- [ ] ${local ? 'Kết quả giải quyết đúng mục tiêu đã nêu.' : 'The result addresses the stated goal.'}\n- [ ] ${local ? 'Người dùng mục tiêu hiểu và dùng được bản đầu.' : 'A target user can understand and use the first version.'}\n- [ ] ${local ? 'Giới hạn và điểm cần kiểm tra được ghi lại.' : 'Constraints and checks are documented.'}\n`;
+    return output;
+  }
+  function buildPrompt() {
+    const type = $('#idea-type').value;
+    const goal = $('#idea-main').value.trim();
+    if (!goal) { $('#idea-main').focus(); setStatus('#idea-status', t('needIdea')); return; }
+    const outputLanguage = $('#idea-language').value;
+    const local = outputLanguage === 'vi';
+    const audience = $('#idea-audience').value.trim();
+    const context = $('#idea-context').value.trim();
+    const constraints = $('#idea-limits').value.trim();
+    const tone = t($('#idea-tone option:checked').dataset.i18n);
+    const taskHint = t(`taskHint${type[0].toUpperCase()}${type.slice(1)}`);
+    const heading = local ? 'Bạn là một cộng sự AI thực tế, biết đặt câu hỏi và biến yêu cầu thành kết quả có thể sử dụng.' : 'You are a practical AI collaborator who asks useful questions and turns requests into usable outcomes.';
+    const fields = local ? {
+      task:'## Việc cần làm',goal:'## Ý tưởng / mục tiêu',audience:'## Người dùng / đối tượng',context:'## Thông tin nền',limits:'## Giới hạn',tone:'## Phong cách',deliver:'## Yêu cầu đầu ra',output:'## Định dạng trả lời'
+    } : {task:'## Task',goal:'## Idea / goal',audience:'## Audience',context:'## Context',limits:'## Constraints',tone:'## Style',deliver:'## Deliverables',output:'## Response format'};
+    const lines=[heading,'',`${fields.task}: ${typeNames[outputLanguage][type] || typeNames[outputLanguage].other}`,`${fields.goal}: ${goal}`];
+    if (audience) lines.push(`${fields.audience}: ${audience}`);
+    if (context) lines.push(`${fields.context}: ${context}`);
+    if (constraints) lines.push(`${fields.limits}: ${constraints}`);
+    lines.push(`${fields.tone}: ${tone}`,`${fields.deliver}: ${taskHint}`,`${fields.output}: ${local ? 'Trả lời bằng tiếng Việt. Nêu giả định rõ ràng, đưa ví dụ cụ thể và kết thúc bằng các bước thực hiện có thể kiểm tra.' : 'Respond in English. State assumptions clearly, give concrete examples, and finish with verifiable next steps.'}`, '',local ? 'Trước khi bắt đầu, chỉ hỏi những thông tin còn thiếu có ảnh hưởng lớn đến kết quả. Nếu đã đủ dữ kiện, hãy làm luôn. Không tự bịa thông tin; chia rõ điều đã biết và điều đang giả định.' : 'Before starting, ask only for missing information that materially affects the result. If there is enough information, proceed. Do not invent facts; separate known information from assumptions.');
+    $('#idea-output').value=lines.join('\n');
+    $('#idea-result').hidden=false;
+    activeIdeaOutput='prompt'; showIdeaOutput();
+    $('#idea-result').scrollIntoView({behavior:'smooth',block:'nearest'});
+    setStatus('#idea-status',t('ideaReady'));
+  }
+  function showIdeaOutput() {
+    const local=$('#idea-language').value==='vi';
+    const isPrompt=activeIdeaOutput==='prompt';
+    $('#idea-output').value=isPrompt ? $('#idea-output').dataset.prompt || $('#idea-output').value : planFor($('#idea-type').value,$('#idea-language').value,$('#idea-main').value.trim(),$('#idea-audience').value.trim(),$('#idea-limits').value.trim());
+    $('#idea-output').dataset.prompt=isPrompt ? $('#idea-output').value : $('#idea-output').dataset.prompt;
+    $('#result-tab-prompt').classList.toggle('is-active',isPrompt);$('#result-tab-prompt').setAttribute('aria-selected',String(isPrompt));
+    $('#result-tab-plan').classList.toggle('is-active',!isPrompt);$('#result-tab-plan').setAttribute('aria-selected',String(!isPrompt));
+    $('#idea-output').setAttribute('aria-label',isPrompt?(local?'Prompt cho công cụ AI':'Prompt for an AI tool'):(local?'Kế hoạch thực hiện':'Execution plan'));
+  }
+  $('#idea-output').addEventListener('input',()=>{if(activeIdeaOutput==='prompt')$('#idea-output').dataset.prompt=$('#idea-output').value;});
+  $('#idea-generate').addEventListener('click',buildPrompt);
+  $('#result-tab-prompt').addEventListener('click',()=>{activeIdeaOutput='prompt';showIdeaOutput();});
+  $('#result-tab-plan').addEventListener('click',()=>{activeIdeaOutput='plan';showIdeaOutput();});
+  $('#idea-copy').addEventListener('click',()=>copyText($('#idea-output').value,'#idea-status'));
+  $('#idea-download').addEventListener('click',()=>{
+    const local=$('#idea-language').value==='vi';
+    const prompt=$('#idea-output').dataset.prompt || $('#idea-output').value;
+    const plan=activeIdeaOutput==='plan'?$('#idea-output').value:planFor($('#idea-type').value,$('#idea-language').value,$('#idea-main').value.trim(),$('#idea-audience').value.trim(),$('#idea-limits').value.trim());
+    const blob=new Blob([`${local?'# Prompt':'# Prompt'}\n\n${prompt}\n\n---\n\n${plan}`],{type:'text/markdown;charset=utf-8'});
+    const anchor=document.createElement('a');anchor.href=URL.createObjectURL(blob);anchor.download='gon-ai-prompt-plan.md';anchor.click();setTimeout(()=>URL.revokeObjectURL(anchor.href),1000);
+  });
+
+  let pdfMode='merge';
+  let pdfFiles=[];
+  let pdfOutputUrl='';
+  const pdfInput=$('#pdf-files');
+  function renderPdfFiles(){
+    const list=$('#pdf-file-list');list.replaceChildren();
+    pdfFiles.forEach((file,index)=>{
+      const row=document.createElement('li');row.className='pdf-file-item';
+      const number=document.createElement('span');number.className='pdf-file-number';number.textContent=String(index+1);
+      const info=document.createElement('span');info.className='pdf-file-info';
+      const name=document.createElement('strong');name.textContent=file.name;
+      const size=document.createElement('small');size.textContent=formatBytes(file.size);
+      info.append(name,size);
+      const actions=document.createElement('span');actions.className='pdf-file-actions';
+      [[-1,'↑','moveUp'],[1,'↓','moveDown'],[0,'×','removeFile']].forEach(([delta,label,key])=>{
+        const button=document.createElement('button');button.type='button';button.textContent=label;button.title=t(key);button.setAttribute('aria-label',`${t(key)}: ${file.name}`);
+        if(key==='removeFile')button.addEventListener('click',()=>{pdfFiles.splice(index,1);renderPdfFiles();$('#pdf-result').hidden=true;});
+        else{button.disabled=(delta===-1&&index===0)||(delta===1&&index===pdfFiles.length-1);button.addEventListener('click',()=>{const target=index+delta;[pdfFiles[index],pdfFiles[target]]=[pdfFiles[target],pdfFiles[index]];renderPdfFiles();});}
+        actions.append(button);
+      });
+      row.append(number,info,actions);list.append(row);
+    });
+  }
+  function addPdfFiles(fileList){
+    const incoming=[...fileList];
+    for(const file of incoming){
+      if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){setStatus('#pdf-status',t('pdfFileType'));continue;}
+      if(file.size>50*1024*1024){setStatus('#pdf-status',t('pdfLarge'));continue;}
+      if(pdfFiles.length>=10){setStatus('#pdf-status',t('pdfMany'));break;}
+      pdfFiles.push(file);
+    }
+    renderPdfFiles();$('#pdf-result').hidden=true;
+  }
+  pdfInput.addEventListener('change',event=>{addPdfFiles(event.target.files);pdfInput.value='';});
+  $('#pdf-drop').addEventListener('dragover',event=>{event.preventDefault();$('#pdf-drop').classList.add('is-dragging');});
+  $('#pdf-drop').addEventListener('dragleave',()=>$('#pdf-drop').classList.remove('is-dragging'));
+  $('#pdf-drop').addEventListener('drop',event=>{event.preventDefault();$('#pdf-drop').classList.remove('is-dragging');addPdfFiles(event.dataTransfer.files);});
+  function setPdfMode(mode){
+    pdfMode=mode;const merge=mode==='merge';
+    $('#pdf-mode-merge').classList.toggle('is-active',merge);$('#pdf-mode-merge').setAttribute('aria-pressed',String(merge));
+    $('#pdf-mode-split').classList.toggle('is-active',!merge);$('#pdf-mode-split').setAttribute('aria-pressed',String(!merge));
+    $('#pdf-range-wrap').hidden=merge;$('#pdf-run span').textContent=merge?t('runPdf'):t('runExtract');$('#pdf-result').hidden=true;
+  }
+  $('#pdf-mode-merge').addEventListener('click',()=>setPdfMode('merge'));
+  $('#pdf-mode-split').addEventListener('click',()=>setPdfMode('split'));
+  function parsePdfRanges(value,pageCount){
+    const result=[];const seen=new Set();
+    for(const raw of value.split(',')){
+      const part=raw.trim();const match=part.match(/^(\d+)(?:\s*-\s*(\d+))?$/);
+      if(!match)throw new Error('range');
+      const start=Number(match[1]),end=Number(match[2]||match[1]);
+      if(start<1||end<start||end>pageCount)throw new Error('range');
+      for(let page=start;page<=end;page++){if(!seen.has(page)){seen.add(page);result.push(page-1);}}
+    }
+    if(!result.length)throw new Error('range');
+    return result;
+  }
+  $('#pdf-run').addEventListener('click',async()=>{
+    if(typeof PDFLib==='undefined'){setStatus('#pdf-status',t('pdfLibraryMissing'));return;}
+    if(!pdfFiles.length){setStatus('#pdf-status',t('pdfNeedOne'));return;}
+    if(pdfMode==='merge'&&pdfFiles.length<2){setStatus('#pdf-status',t('pdfNeedTwo'));return;}
+    const button=$('#pdf-run');button.disabled=true;
+    try{
+      const result=await PDFLib.PDFDocument.create();
+      if(pdfMode==='merge'){
+        for(const file of pdfFiles){
+          const source=await PDFLib.PDFDocument.load(await file.arrayBuffer());
+          const pages=await result.copyPages(source,source.getPageIndices());pages.forEach(page=>result.addPage(page));
+        }
+      }else{
+        const source=await PDFLib.PDFDocument.load(await pdfFiles[0].arrayBuffer());
+        const pageIndexes=parsePdfRanges($('#pdf-ranges').value,source.getPageCount());
+        const pages=await result.copyPages(source,pageIndexes);pages.forEach(page=>result.addPage(page));
+      }
+      const bytes=await result.save();const blob=new Blob([bytes],{type:'application/pdf'});
+      if(pdfOutputUrl)URL.revokeObjectURL(pdfOutputUrl);pdfOutputUrl=URL.createObjectURL(blob);
+      $('#pdf-download').href=pdfOutputUrl;$('#pdf-download').download=pdfMode==='merge'?'gon-pdf-merged.pdf':'gon-pdf-pages.pdf';
+      $('#pdf-result-info').textContent=`${pdfMode==='merge'?t('pdfReadyMerge'):t('pdfReadyExtract')} · ${formatBytes(blob.size)}`;
+      $('#pdf-result').hidden=false;setStatus('#pdf-status',pdfMode==='merge'?t('pdfReadyMerge'):t('pdfReadyExtract'));
+    }catch(error){setStatus('#pdf-status',error.message==='range'?t('pdfBadRange'):t('pdfFail'));}
+    finally{button.disabled=false;}
+  });
+
   $('#text-input').addEventListener('input', event => { $('#text-count').textContent = countText(event.target.value); });
   $('#text-clear').addEventListener('click', () => { $('#text-input').value = ''; $('#text-count').textContent = countText(''); $('#text-input').focus(); setStatus('#text-status', ''); });
   $$('[data-text-action]').forEach(button => button.addEventListener('click', () => {
@@ -71,6 +262,10 @@
       case 'sort': input.value = lines.filter(line => line.trim()).sort((a,b) => a.localeCompare(b, language, {sensitivity:'base'})).join('\n'); setStatus('#text-status', t('textSorted')); break;
       case 'upper': input.value = value.toLocaleUpperCase(language); setStatus('#text-status', t('textCleaned')); break;
       case 'lower': input.value = value.toLocaleLowerCase(language); setStatus('#text-status', t('textCleaned')); break;
+      case 'jsonPretty': case 'jsonMinify':
+        try { const parsed=JSON.parse(value);input.value=JSON.stringify(parsed,null,button.dataset.textAction==='jsonPretty'?2:0);setStatus('#text-status',t('jsonReady')); }
+        catch(error){setStatus('#text-status',`${t('jsonInvalid')} ${error.message}`);}
+        break;
     }
     $('#text-count').textContent = countText(input.value);
   }));

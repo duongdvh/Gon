@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f8f6">
-  <meta name="description" content="Gọn là bộ tiện ích miễn phí, riêng tư và dễ dùng: tạo QR, xử lý văn bản, tạo mật khẩu và nén ảnh ngay trên trình duyệt.">
-  <title>Gọn — Việc nhỏ, làm nhanh</title>
+  <meta name="description" content="Gọn biến ý tưởng thành prompt và kế hoạch làm việc cùng AI; đồng thời cung cấp công cụ PDF, QR, văn bản và hình ảnh miễn phí ngay trên trình duyệt.">
+  <title>Gọn — Ý tưởng thành việc làm được</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='15' fill='%230b7a63'/%3E%3Cpath d='M31 16a12 12 0 1 0 2 14h-9v-6h16v4a18 18 0 1 1-5-15z' fill='white'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" integrity="sha512-pUhApVQtLbnpLtJn6DuzDD5o2xtmLJnJ7oBoMsBnzOkVkpqofGLGPaBJ6ayD2zQe3lCgCibhJBi4cj5wAxwVKA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -50,7 +51,9 @@
 
       <div class="tool-layout">
         <div class="tool-list" role="tablist" aria-label="Danh sách tiện ích" aria-orientation="vertical">
-          <button class="tool-tab is-active" id="tab-text" role="tab" aria-selected="true" aria-controls="panel-text" data-panel="text" type="button"><span class="tool-tab-icon icon-text">Aa</span><span class="tool-tab-copy"><strong data-i18n="textTool">Xử lý văn bản</strong><small data-i18n="textToolSub">Đếm, làm sạch, sắp xếp</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+          <button class="tool-tab is-active" id="tab-idea" role="tab" aria-selected="true" aria-controls="panel-idea" data-panel="idea" type="button"><span class="tool-tab-icon icon-idea">✦</span><span class="tool-tab-copy"><strong data-i18n="ideaTool">Ý tưởng → AI</strong><small data-i18n="ideaToolSub">Tạo prompt và kế hoạch</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+          <button class="tool-tab" id="tab-text" role="tab" aria-selected="false" aria-controls="panel-text" data-panel="text" type="button" tabindex="-1"><span class="tool-tab-icon icon-text">Aa</span><span class="tool-tab-copy"><strong data-i18n="textTool">Xử lý văn bản</strong><small data-i18n="textToolSub">Đếm, làm sạch, sắp xếp</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+          <button class="tool-tab" id="tab-pdf" role="tab" aria-selected="false" aria-controls="panel-pdf" data-panel="pdf" type="button" tabindex="-1"><span class="tool-tab-icon icon-pdf">PDF</span><span class="tool-tab-copy"><strong data-i18n="pdfTool">Gộp / tách PDF</strong><small data-i18n="pdfToolSub">Xử lý tài liệu tại máy</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-qr" role="tab" aria-selected="false" aria-controls="panel-qr" data-panel="qr" type="button" tabindex="-1"><span class="tool-tab-icon icon-qr">▦</span><span class="tool-tab-copy"><strong data-i18n="qrTool">Tạo mã QR</strong><small data-i18n="qrToolSub">Chia sẻ liên kết, nội dung</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-password" role="tab" aria-selected="false" aria-controls="panel-password" data-panel="password" type="button" tabindex="-1"><span class="tool-tab-icon icon-password">✳</span><span class="tool-tab-copy"><strong data-i18n="passwordTool">Tạo mật khẩu</strong><small data-i18n="passwordToolSub">Ngẫu nhiên, an toàn</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
           <button class="tool-tab" id="tab-image" role="tab" aria-selected="false" aria-controls="panel-image" data-panel="image" type="button" tabindex="-1"><span class="tool-tab-icon icon-image">▧</span><span class="tool-tab-copy"><strong data-i18n="imageTool">Nén ảnh</strong><small data-i18n="imageToolSub">Giảm dung lượng ngay tại máy</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
@@ -58,7 +61,34 @@
         </div>
 
         <div class="tool-stage">
-          <section class="tool-panel is-active" id="panel-text" role="tabpanel" aria-labelledby="tab-text">
+          <section class="tool-panel is-active" id="panel-idea" role="tabpanel" aria-labelledby="tab-idea">
+            <div class="panel-heading"><div><p class="panel-kicker" data-i18n="ideaKicker">AI IDEA LAB</p><h3 data-i18n="ideaTitle">Biến ý tưởng thành việc làm được</h3></div><span class="panel-symbol symbol-idea" aria-hidden="true">✦</span></div>
+            <p class="idea-intro" data-i18n="ideaIntro">Mô tả điều bạn muốn tạo. Gọn sẽ soạn prompt rõ ràng và một lộ trình bắt đầu để bạn mang sang ChatGPT, Gemini, Claude hoặc công cụ AI khác.</p>
+            <div class="idea-form-grid">
+              <label class="control-label"><span data-i18n="ideaType">Bạn muốn làm gì?</span><select class="select-input" id="idea-type"><option value="website" data-i18n="ideaWebsite">Website / ứng dụng</option><option value="video" data-i18n="ideaVideo">Video ngắn</option><option value="social" data-i18n="ideaSocial">Bài đăng mạng xã hội</option><option value="image" data-i18n="ideaImage">Hình ảnh / thiết kế</option><option value="learning" data-i18n="ideaLearning">Học tập / nghiên cứu</option><option value="business" data-i18n="ideaBusiness">Ý tưởng kinh doanh</option><option value="problem" data-i18n="ideaProblem">Giải quyết vấn đề</option><option value="other" data-i18n="ideaOther">Việc khác</option></select></label>
+              <label class="control-label"><span data-i18n="ideaOutputLanguage">Ngôn ngữ đầu ra</span><select class="select-input" id="idea-language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select></label>
+            </div>
+            <label class="field-label" for="idea-main" data-i18n="ideaMainLabel">Ý tưởng hoặc mục tiêu *</label>
+            <textarea class="text-input idea-main" id="idea-main" rows="3" data-i18n-placeholder="ideaMainPlaceholder" placeholder="Ví dụ: làm website giúp chủ quán nhỏ tạo menu QR và cập nhật món dễ dàng..."></textarea>
+            <div class="idea-form-grid idea-secondary-fields">
+              <label class="control-label"><span data-i18n="ideaAudience">Ai sẽ dùng?</span><input class="number-input" id="idea-audience" type="text" data-i18n-placeholder="ideaAudiencePlaceholder" placeholder="Ví dụ: chủ quán cà phê nhỏ"></label>
+              <label class="control-label"><span data-i18n="ideaTone">Phong cách mong muốn</span><select class="select-input" id="idea-tone"><option value="clear" data-i18n="toneClear">Rõ ràng, thực tế</option><option value="friendly" data-i18n="toneFriendly">Thân thiện, gần gũi</option><option value="creative" data-i18n="toneCreative">Sáng tạo, nổi bật</option><option value="professional" data-i18n="toneProfessional">Chuyên nghiệp</option></select></label>
+            </div>
+            <label class="field-label" for="idea-context" data-i18n="ideaContext">Thông tin nền, nền tảng hoặc chi tiết quan trọng</label>
+            <textarea class="text-input idea-context" id="idea-context" rows="2" data-i18n-placeholder="ideaContextPlaceholder" placeholder="Mục đích, nền tảng, thời lượng, tình huống hiện tại..."></textarea>
+            <label class="field-label field-label-spaced" for="idea-limits" data-i18n="ideaLimits">Giới hạn hoặc điều cần tránh</label>
+            <input class="number-input full-input" id="idea-limits" type="text" data-i18n-placeholder="ideaLimitsPlaceholder" placeholder="Ngân sách, thời hạn, công cụ sẵn có, điều không muốn...">
+            <button class="primary-button idea-generate" id="idea-generate" type="button"><span data-i18n="generateBrief">Tạo prompt và kế hoạch</span><span aria-hidden="true">✦</span></button>
+            <div class="idea-result" id="idea-result" hidden>
+              <div class="result-tabs" role="tablist" aria-label="Kết quả AI Idea Lab"><button class="result-tab is-active" id="result-tab-prompt" type="button" role="tab" aria-selected="true" aria-controls="idea-output">Prompt</button><button class="result-tab" id="result-tab-plan" type="button" role="tab" aria-selected="false" aria-controls="idea-output">Kế hoạch</button></div>
+              <label class="sr-only" for="idea-output" data-i18n="resultLabel">Kết quả được tạo</label><textarea class="text-input idea-output" id="idea-output" rows="11" readonly></textarea>
+              <div class="result-actions"><button class="secondary-button" id="idea-copy" type="button" data-i18n="copyResult">Sao chép</button><button class="secondary-button" id="idea-download" type="button" data-i18n="downloadPlan">Tải prompt + kế hoạch (.md)</button></div>
+              <p class="helper-text" data-i18n="ideaLocalNote">Nội dung được tạo trên thiết bị này, không gửi tới dịch vụ AI. Sao chép prompt sang công cụ AI bạn chọn.</p>
+            </div>
+            <p class="sr-status" id="idea-status" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="tool-panel" id="panel-text" role="tabpanel" aria-labelledby="tab-text" hidden>
             <div class="panel-heading"><div><p class="panel-kicker" data-i18n="textKicker">VĂN BẢN</p><h3 data-i18n="textTitle">Làm gọn câu chữ</h3></div><span class="panel-symbol symbol-text" aria-hidden="true">Aa</span></div>
             <label class="field-label" for="text-input" data-i18n="textLabel">Nội dung của bạn</label>
             <textarea id="text-input" class="text-input" rows="7" data-i18n-placeholder="textPlaceholder" placeholder="Dán hoặc nhập văn bản tại đây..."></textarea>
@@ -70,9 +100,24 @@
               <button class="action-button" type="button" data-text-action="sort" data-i18n="sortLines">Sắp xếp dòng A → Z</button>
               <button class="action-button" type="button" data-text-action="upper" data-i18n="uppercase">CHỮ HOA</button>
               <button class="action-button" type="button" data-text-action="lower" data-i18n="lowercase">chữ thường</button>
+              <button class="action-button" type="button" data-text-action="jsonPretty" data-i18n="jsonPretty">Định dạng JSON</button>
+              <button class="action-button" type="button" data-text-action="jsonMinify" data-i18n="jsonMinify">Thu gọn JSON</button>
               <button class="action-button action-copy" id="text-copy" type="button" data-i18n="copyText">Sao chép văn bản</button>
             </div>
             <p class="sr-status" id="text-status" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="tool-panel" id="panel-pdf" role="tabpanel" aria-labelledby="tab-pdf" hidden>
+            <div class="panel-heading"><div><p class="panel-kicker" data-i18n="pdfKicker">TÀI LIỆU</p><h3 data-i18n="pdfTitle">Gộp hoặc trích trang PDF</h3></div><span class="panel-symbol symbol-pdf" aria-hidden="true">PDF</span></div>
+            <p class="idea-intro" data-i18n="pdfIntro">Chọn nhiều tệp để gộp theo thứ tự, hoặc lấy riêng các trang cần dùng. Tệp được xử lý trong trình duyệt.</p>
+            <div class="mode-switch" role="group" aria-label="Chọn thao tác PDF"><button class="mode-button is-active" id="pdf-mode-merge" type="button" aria-pressed="true" data-i18n="mergePdf">Gộp PDF</button><button class="mode-button" id="pdf-mode-split" type="button" aria-pressed="false" data-i18n="extractPdf">Trích trang</button></div>
+            <label class="drop-zone pdf-drop" id="pdf-drop" for="pdf-files"><span class="upload-icon" aria-hidden="true">↑</span><strong data-i18n="dropPdf">Thả tệp PDF hoặc chọn tệp</strong><small data-i18n="pdfLimit">Tối đa 10 tệp · 50 MB mỗi tệp</small><input id="pdf-files" type="file" accept="application/pdf,.pdf" multiple></label>
+            <ol class="pdf-file-list" id="pdf-file-list" aria-label="Tệp PDF đã chọn"></ol>
+            <div class="pdf-range-wrap" id="pdf-range-wrap" hidden><label class="field-label" for="pdf-ranges" data-i18n="pageRanges">Trang cần trích</label><input class="number-input full-input" id="pdf-ranges" type="text" placeholder="Ví dụ: 1-3, 5, 8-10"><small class="helper-text" data-i18n="rangeHint">Ghi số trang, dải trang hoặc kết hợp; số trang bắt đầu từ 1.</small></div>
+            <button class="primary-button pdf-run" id="pdf-run" type="button"><span data-i18n="runPdf">Gộp các PDF</span><span aria-hidden="true">↘</span></button>
+            <div class="pdf-result" id="pdf-result" hidden><span id="pdf-result-info"></span><a class="secondary-button download-link" id="pdf-download" download="gon-pdf.pdf" data-i18n="downloadPdf">Tải PDF</a></div>
+            <p class="helper-text" data-i18n="pdfPrivacy">Tài liệu không được tải lên máy chủ. PDF mã hóa hoặc có hạn chế quyền có thể không xử lý được.</p>
+            <p class="sr-status" id="pdf-status" role="status" aria-live="polite"></p>
           </section>
 
           <section class="tool-panel" id="panel-qr" role="tabpanel" aria-labelledby="tab-qr" hidden>
