@@ -40,6 +40,45 @@ Gọn là bộ tiện ích web miễn phí, ưu tiên điện thoại và quyề
 | `app.js` | Idea Lab, PDF, văn bản/JSON, QR, mật khẩu, nén ảnh và hai ngôn ngữ |
 | `.github/workflows/pages.yml` | Tự động xuất bản lên GitHub Pages |
 
+## Quy tắc đặt tên và commit
+
+Các quy ước dưới đây được tổng hợp từ cấu trúc hiện tại và dùng làm hướng dẫn cho thay đổi mới; chúng không yêu cầu đổi tên các tệp đã tồn tại.
+
+### Quy tắc đặt tên
+
+- Giữ các điểm vào hiện có: `index.html`, `app.js`, `styles.css`, `converter-extra.js`; giữ đúng chữ hoa/thường của `README.md` và `THIRD_PARTY_NOTICES.md`. Không đổi tên nếu chưa cập nhật toàn bộ liên kết và kiểm tra website.
+- Với tệp và thư mục mới, ưu tiên chữ thường, tên mô tả, ngăn cách bằng dấu gạch ngang (**kebab-case**), ví dụ `pdf-preview.js`. Không chứa thông tin cá nhân trong tên tệp công khai.
+- Với JavaScript, dùng **camelCase** cho biến và hàm, ví dụ `convertFiles`, `renderConvertFiles`; với hằng số có tính chất cố định toàn cục, có thể dùng `UPPER_SNAKE_CASE` khi phù hợp. Các tên đang dùng được giữ nguyên.
+- Với `id` HTML và class CSS mới, dùng **kebab-case**, ví dụ `convert-files`, `pdf-file-list`; mỗi `id` là duy nhất và các tham chiếu JavaScript phải khớp.
+- Nếu tạo nhánh cho thay đổi, dùng tên ngắn gọn, dễ hiểu như `fix/mobile-picker` hoặc `feat/pdf-preview`; đây là hướng dẫn cho nhánh mới, không đổi `main`.
+
+### Quy tắc commit khi sửa mã
+
+Lịch sử hiện có cả thông điệp mô tả trực tiếp và một số tiền tố kiểu `feat:`; không phải mọi commit cũ đều theo cùng một chuẩn. **Quy tắc áp dụng cho commit mới từ đây:** viết tiêu đề ngắn bằng tiếng Anh, bắt đầu bằng động từ nguyên mẫu và mô tả thay đổi cụ thể, ví dụ:
+
+```text
+Add image conversion options
+Fix mobile download button
+Update contributor documentation
+```
+
+- Ưu tiên một thay đổi có liên quan cho mỗi commit; không dùng tiêu đề mơ hồ như `update`, `fix` hoặc `changes`. Có thể thêm phần mô tả bên dưới sau một dòng trống để giải thích lý do, ảnh hưởng và cách kiểm tra.
+- Trước khi commit, kiểm tra `git status`, `git diff`, chạy các kiểm tra phù hợp và rà soát để không đưa mật khẩu, token, dữ liệu cá nhân hoặc tệp không cần thiết lên repo công khai.
+- Chỉ commit những tệp thuộc phạm vi thay đổi. Nếu dùng mã hoặc tài nguyên từ bên ngoài, kiểm tra quyền sử dụng và điều kiện giấy phép, giữ thông báo bản quyền và cập nhật phần ghi nguồn khi cần.
+- Không tự đổi tác giả, xóa ghi công hoặc viết lại lịch sử đã chia sẻ. Nếu có đồng tác giả thật sự, chỉ thêm `Co-authored-by: Tên <email>` khi thông tin đó chính xác và được đồng ý; không tự nhận đồng tác giả.
+- Trên GitHub, dùng **Commit changes…**, nhập tiêu đề theo quy tắc và chọn nhánh phù hợp. Trên máy tính, ví dụ:
+
+```bash
+git status
+git diff
+git add duong-dan/tep-da-sua
+git diff --cached
+git commit -m "Fix mobile download button"
+git push origin ten-nhanh
+```
+
+Thay đường dẫn và tên nhánh bằng giá trị thực tế; `git diff --cached` hiển thị đúng phần đã chuẩn bị commit. Đối với thay đổi lớn, tạo nhánh và mở pull request để xem lại trước khi gộp; với repo cá nhân, có thể cập nhật `main` theo quy trình hiện tại.
+
 ## Công nghệ và quyền riêng tư
 
 HTML, CSS và JavaScript thuần; không có backend, analytics hay lưu nội dung người dùng. Tệp PDF, ảnh và DOCX được đọc và xử lý trên thiết bị. QRCode.js, pdf-lib, Mammoth.js và html2pdf.js được tải từ cdnjs; xem [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
@@ -91,6 +130,12 @@ This is a static website with no build step. Open `index.html` or preview it wit
 | `styles.css` | Responsive layout, interaction states, and accessibility styles |
 | `app.js` | Idea Lab, PDF, text/JSON, QR, password, image compression, and bilingual behavior |
 | `.github/workflows/pages.yml` | Automatic GitHub Pages deployment |
+
+### Naming and commit guidance
+
+Keep established file names and public URLs unchanged. For new names, use descriptive lowercase kebab-case for files, folders, HTML IDs and CSS classes (for example `image-preview`), JavaScript `camelCase` for variables and functions, and `UPPER_SNAKE_CASE` for constants where appropriate. Check existing conventions and references before renaming anything.
+
+For **new commits**, use a concise English imperative subject describing the change, such as `Add image conversion options`, `Fix mobile download button`, or `Update contributor documentation`. Existing history contains both plain subjects and occasional `feat:` prefixes; older commits are not rewritten. Review `git status`, `git diff` and `git diff --cached`, run relevant checks, keep each commit focused, and never commit secrets or private data. Respect third-party licenses and preserve attribution; add a `Co-authored-by` trailer only for a real consenting co-author.
 
 ## Technology and privacy
 
