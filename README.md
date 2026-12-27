@@ -103,3 +103,9 @@ Plain HTML, CSS, and JavaScript; no backend, analytics, or storage of user conte
 - [GitHub @duongdvh](https://github.com/duongdvh)
 
 </details>
+
+## Chuyển đổi PDF bổ sung / Additional PDF conversions
+
+Chọn **Chuyển đổi PDF**: ảnh JPG/PNG/WebP, DOCX và TXT sang PDF; PDF sang PNG, JPG hoặc TXT. PDF nhiều trang được xuất thành ZIP; tối đa 100 trang, 50 MB mỗi PDF và 2 MB mỗi TXT. TXT cần UTF-8. PDF sang TXT chỉ trích văn bản có sẵn, không hỗ trợ OCR; vị trí và thứ tự văn bản có thể khác tài liệu gốc. TXT sang PDF có thể khác bố cục gốc. PDF bị mã hóa có thể không xử lý được. Tệp được xử lý trên thiết bị; pdf.js, JSZip và các thư viện khác cần mạng để tải.
+
+Use **PDF converter** for JPG/PNG/WebP, DOCX or TXT to PDF, and PDF to PNG, JPG or TXT. Multi-page image exports are zipped. Limit: 100 pages, 50 MB per PDF, 2 MB per UTF-8 TXT. Text extraction does not OCR scans and may alter reading order. Encrypted PDFs may fail. Processing is local; libraries require an internet connection.
