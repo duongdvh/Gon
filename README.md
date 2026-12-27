@@ -2,6 +2,15 @@
 
 **Website:** [gon](https://duongdvh.github.io/Gon/) · **Author:** [Hai Duong · HACKATO](https://duongdvh.github.io/Profile/)
 
+
+![Ảnh chụp trang chủ Gọn và phần đầu công cụ Ý tưởng → AI](docs/images/gon-overview.jpg)
+
+**Idea Lab làm gì?** Gọn ghép prompt và kế hoạch từ các mẫu có sẵn trong trình duyệt; bạn sao chép kết quả sang công cụ AI mình chọn. Gọn **không tự gọi mô hình AI**. Các công cụ tệp cũng xử lý nội dung trên thiết bị; một số thư viện cần mạng để tải.
+
+[Thử website Gọn](https://duongdvh.github.io/Gon/) · [Hướng dẫn chạy trên máy](#chạy-trên-máy)
+
+*The screenshot shows the live static website. Idea Lab assembles prompts locally; it does not call an AI model.*
+
 <details open>
 <summary><strong>🇻🇳 VN · Hướng dẫn tiếng Việt</strong></summary>
 
