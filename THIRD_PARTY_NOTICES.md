@@ -64,3 +64,9 @@ PDF.js 3.11.174, Apache License 2.0: https://github.com/mozilla/pdf.js/blob/v3.1
 JSZip 3.10.1, MIT or GPL-3.0: https://github.com/Stuk/jszip/blob/v3.10.1/LICENSE.markdown
 
 These libraries are loaded from cdnjs for local browser-side PDF rendering and ZIP creation.
+
+## heic2any
+
+HEIC/HEIF decoding for image-to-PDF uses [heic2any 0.0.4](https://github.com/alexcorvi/heic2any), licensed under the [MIT License](https://github.com/alexcorvi/heic2any/blob/master/LICENSE). The library is loaded on demand from cdnjs and runs in the browser.
+
+The upstream distribution includes libheif and libde265 components; their licenses and source are available at https://github.com/strukturag/libheif and https://github.com/strukturag/libde265. See the upstream license discussion at https://github.com/alexcorvi/heic2any/issues/59. The unmodified decoder is loaded as a separate third-party file from cdnjs.

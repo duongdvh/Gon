@@ -13,7 +13,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.9.1/mammoth.browser.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script defer src="app.js?v=image-picker-1"></script>
+  <script defer src="app.js?v=heic-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Bỏ qua điều hướng</a>
@@ -127,7 +127,7 @@
             <div class="panel-heading"><div><p class="panel-kicker" data-i18n="convertKicker">CHUYỂN ĐỔI TỆP</p><h3 data-i18n="convertTitle">Chuyển đổi tệp PDF</h3></div><span class="panel-symbol symbol-convert" aria-hidden="true">⇄</span></div>
             <p class="idea-intro" data-i18n="convertIntro">Chọn loại tệp cần chuyển. Tệp được xử lý trực tiếp trên thiết bị của bạn.</p>
             <div class="mode-switch" role="group" aria-label="Chọn loại chuyển đổi"><button class="mode-button is-active" id="convert-mode-images" type="button" aria-pressed="true" data-i18n="convertImages">Ảnh → PDF</button><button class="mode-button" id="convert-mode-docx" type="button" aria-pressed="false" data-i18n="convertDocx">DOCX → PDF</button></div>
-            <label class="drop-zone convert-drop" id="convert-drop" for="convert-files"><span class="upload-icon" aria-hidden="true">↑</span><strong id="convert-drop-title" data-i18n="convertDropImages">Chọn một hoặc nhiều ảnh</strong><small id="convert-drop-sub" data-i18n="convertImageLimit">JPG, PNG, WebP · Tối đa 10 ảnh, 20 MB mỗi ảnh</small><input id="convert-files" type="file" accept="image/*" multiple></label>
+            <label class="drop-zone convert-drop" id="convert-drop" for="convert-files"><span class="upload-icon" aria-hidden="true">↑</span><strong id="convert-drop-title" data-i18n="convertDropImages">Chọn một hoặc nhiều ảnh</strong><small id="convert-drop-sub" data-i18n="convertImageLimit">JPG, PNG, WebP, HEIC, HEIF · Tối đa 10 ảnh, 20 MB mỗi ảnh</small><input id="convert-files" type="file" accept="image/*" multiple></label>
             <ol class="pdf-file-list" id="convert-file-list" aria-label="Tệp được chọn"></ol>
             <div class="docx-preview-wrap" id="docx-preview-wrap" hidden><h4 data-i18n="docxPreview">Xem trước nội dung</h4><div class="docx-preview" id="docx-preview"></div></div>
             <button class="primary-button convert-run" id="convert-run" type="button"><span id="convert-run-label" data-i18n="convertImagesRun">Tạo PDF từ ảnh</span><span aria-hidden="true">↘</span></button>
