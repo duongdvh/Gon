@@ -1,4 +1,19 @@
+<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+
 # Gọn · Everyday tools, made simple
+<p align="center"><strong>Công cụ PDF, hình ảnh, văn bản, QR và Idea Lab ưu tiên riêng tư.</strong></p>
+<p align="center">[Mở ứng dụng](https://duongdvh.github.io/Gon/) · [GitHub](https://github.com/duongdvh/Gon)</p>
+<p align="center"><img src="docs/images/gon-overview.jpg" width="880" alt="Gọn · Everyday Tools"></p>
+<p align="center"><sub>Ảnh chụp website từ dự án.</sub></p>
+
+| Điểm nổi bật | Mô tả |
+|---|---|
+| 01 | PDF và ảnh |
+| 02 | QR, JSON và mật khẩu |
+| 03 | Idea Lab xử lý tại máy |
+
+---
+
 
 **Website:** [gon](https://duongdvh.github.io/Gon/) · **Author:** [Hai Duong · HACKATO](https://duongdvh.github.io/Profile/)
 
