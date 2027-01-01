@@ -1,69 +1,99 @@
-<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 # Gọn · Everyday Tools
-<p align="center"><strong>Privacy-first browser tools for PDF, images, text, QR, and Idea Lab.</strong></p>
-<p align="center">[Open app](https://duongdvh.github.io/Gon/) · [GitHub](https://github.com/duongdvh/Gon)</p>
+
+Privacy-first PDF, image, text, QR and local Idea Lab utilities.
+
+
+## Demo
+
 <p align="center"><img src="docs/images/gon-overview.jpg" width="880" alt="Gọn · Everyday Tools"></p>
-<p align="center"><sub>Real screenshot included in the project.</sub></p>
 
-| Features | Description |
-|---|---|
-| 01 | PDF and images |
-| 02 | QR, JSON and passwords |
-| 03 | Local Idea Lab |
+Existing repository image.
 
----
+[Open demo / view releases](https://duongdvh.github.io/Gon/)
 
+## Table of contents
 
-Privacy-first browser tools for PDF, images, text, QR, and Idea Lab.
+- [Introduction](#introduction)
+- [Features](#features)
+- [Technology](#technology)
+- [System requirements and installation](#system-requirements-and-installation)
+- [Usage](#usage)
+- [Configuration](#configuration)
+- [Directory structure](#directory-structure)
+- [Testing](#testing)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [FAQ](#faq)
+- [License and contact](#license-and-contact)
 
-## About
+## Introduction
 
-Gọn is a free, privacy-minded set of web utilities designed for everyday use and mobile screens. It turns ideas into AI-ready prompts and plans, merges or extracts PDF pages, converts images or DOCX files to PDF, formats text/JSON, makes QR codes, generates random passwords, and compresses images in the browser. No account is needed; content and files are not uploaded to a server.
+For people who need everyday file and text tools in a browser without installing an app.
 
-## Use
+## Features
 
-1. Open [Gọn](https://duongdvh.github.io/Gon/).
-2. Choose **Idea → AI** to create a prompt and plan for a website, short video, social post, image, learning task, business idea, or problem.
-3. Choose another tool to format text/JSON, merge or extract PDF pages, convert JPG/PNG/WebP/HEIC/HEIF or DOCX to PDF, make a QR code, generate a password, or compress an image.
-4. Enter content or choose files, adjust options, then copy or download the result.
+- Merge/extract PDF; JPG/PNG/WebP/HEIC/HEIF, DOCX, TXT → PDF; PDF → PNG/JPG/TXT.
+- Image compression, text, JSON, QR and Web Crypto password generator.
+- Idea Lab prepares prompts/plans locally, without AI API calls.
 
-## Tools
+## Technology
 
-- **Text tools:** count characters/words, remove extra spaces or duplicate lines, sort lines, change case, and copy.
-- **Idea → AI:** generate a detailed prompt and a multi-step plan for a project. Gọn does not call an AI API; copy the prompt into ChatGPT, Gemini, Claude, or another tool.
-- **PDF:** merge up to 10 reorderable files or extract page ranges such as `1-3, 5, 8-10`. Limit: 50 MB per file.
-- **Convert:** combine up to 10 JPG/PNG/WebP/HEIC/HEIF images into a PDF (20 MB per image), or convert one DOCX up to 30 MB. DOCX includes a preview; layout may differ from Word because it is rendered through HTML.
-- **JSON:** validate and format or minify valid JSON.
-- **QR code maker:** turn a link or text into a PNG QR code. QRCode.js is loaded from cdnjs, so an internet connection is required for QR generation.
-- **Password generator:** choose 8–64 characters and character groups. Random values come from the browser's Web Crypto API.
-- **Image compressor:** accepts JPG, PNG, or WebP files up to 20 MB. Choose WebP/JPG, quality, and maximum width, then download the processed image.
+HTML, CSS, JavaScript, pdf.js, JSZip, QRCode.js.
 
-## Run locally
+## System requirements and installation
 
-This is a static website with no build step. Open `index.html` or preview it with VS Code Live Server. Idea prompts are assembled locally; QR, PDF, DOCX, and image conversion use libraries from cdnjs, so these features need an internet connection to load their libraries. Fonts also need internet.
+Requires a modern browser; no npm or build. For a local HTTP preview, install Git and Python 3, then run:
 
-## Files
+```bash
+git clone https://github.com/duongdvh/Gon.git
+cd Gon
+python -m http.server 8080
+```
 
-| File | Purpose |
-|---|---|
-| `index.html` | Content, interface, and language controls |
-| `styles.css` | Responsive layout, interaction states, and accessibility styles |
-| `app.js` | Idea Lab, PDF, text/JSON, QR, password, image compression, and bilingual behavior |
-| `.github/workflows/pages.yml` | Automatic GitHub Pages deployment |
+Open http://localhost:8080/. On Windows, use `py -m http.server 8080` if needed.
 
-### Naming and commit guidance
+## Usage
 
-Keep established file names and public URLs unchanged. For new names, use descriptive lowercase kebab-case for files, folders, HTML IDs and CSS classes (for example `image-preview`), JavaScript `camelCase` for variables and functions, and `UPPER_SNAKE_CASE` for constants where appropriate. Check existing conventions and references before renaming anything.
+Select a tool, input a file or text, process and download the result. Multi-page PDF images can be downloaded individually or as ZIP; use Share/Save on phones if supported.
 
-For **new commits**, use a concise English imperative subject describing the change, such as `Add image conversion options`, `Fix mobile download button`, or `Update contributor documentation`. Existing history contains both plain subjects and occasional `feat:` prefixes; older commits are not rewritten. Review `git status`, `git diff` and `git diff --cached`, run relevant checks, keep each commit focused, and never commit secrets or private data. Respect third-party licenses and preserve attribution; add a `Co-authored-by` trailer only for a real consenting co-author.
+## Configuration
 
-## Technology and privacy
+Limits: PDF 50 MB/file, up to 100 conversion pages; merge up to 10 PDFs/images, images 20 MB, DOCX 30 MB, UTF-8 TXT 2 MB. Compression supports JPG/PNG/WebP only. Unsupported HEIC variants may fail; first frame only. Customize `app.js`, `converter-extra.js`, and `styles.css`.
 
-Plain HTML, CSS, and JavaScript; no backend, analytics, or storage of user content. PDFs, images, and DOCX files are read and processed on the device. QRCode.js, pdf-lib, Mammoth.js, and html2pdf.js are loaded from cdnjs; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The Idea Lab direction is informed by [Decision Lab's 2025 report](https://www.decisionlab.co/blog/vietnam-consumer-ai-market-2025-78-of-online-population-have-engaged-with-ai-one-third-turn-it-into-a-daily-habit), which highlights AI use for image/video editing, written content, and idea visualization in Vietnam.
+## Directory structure
 
-## Links
+- `index.html`
+- `styles.css`
+- `app.js`
+- `converter-extra.js`
+- `THIRD_PARTY_NOTICES.md`
+- `.github/workflows/pages.yml`
 
-- [Gọn website](https://duongdvh.github.io/Gon/)
-- [Hai Duong's profile](https://duongdvh.github.io/Profile/)
-- [GitHub @duongdvh](https://github.com/duongdvh)
+## Testing
+
+Open the UI on desktop and mobile, exercise the primary flow, inspect console and asset paths.
+
+## Roadmap
+
+[CẦN BỔ SUNG] — official roadmap not confirmed.
+
+## Contributing
+
+Dedicated `CONTRIBUTING.md`: [CẦN BỔ SUNG]. Open an issue or PR, keep the scope focused, verify changes and do not commit tokens or private data.
+
+## FAQ
+
+**Does scanned PDF support OCR?** No; TXT extracts existing text. Files are processed locally; CDN libraries need Internet and encrypted PDFs may fail.
+
+## License and contact
+
+See the terms and scope in the [existing LICENSE](LICENSE). This documentation does not modify licensing or asset rights.
+
+Repository owner / contact: [@duongdvh](https://github.com/duongdvh). Report issues via [Issues](https://github.com/duongdvh/Gon/issues).
+
+**Detailed documentation before standardization:** [README.en.md](https://github.com/duongdvh/Gon/blob/25914a7a576aa089cb07cb4cea59d6e58f14f1cf/README.en.md). Retained for advanced instructions and prior conventions; recheck against current source.
