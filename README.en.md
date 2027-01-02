@@ -16,21 +16,6 @@ Existing repository image.
 
 [Open demo / view releases](https://duongdvh.github.io/Gon/)
 
-## Table of contents
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technology](#technology)
-- [System requirements and installation](#system-requirements-and-installation)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Directory structure](#directory-structure)
-- [Testing](#testing)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [License and contact](#license-and-contact)
-
 ## Introduction
 
 For people who need everyday file and text tools in a browser without installing an app.
